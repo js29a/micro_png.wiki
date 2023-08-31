@@ -1,10 +1,11 @@
 data structure
 --------------
 
-Image::data() always returns RGBA as (u16, u16, u16, u16) vector of rows containing pixels, i.e. indexing looks this way:
+`Image::data()` always returns RGBA as `(u16, u16, u16, u16)` vector of rows containing pixels, i.e. indexing looks this way:
 ```rust
 let pixel = image.data()[y][x];
 ```
+so it's a HDR image.
 
 `Image::raw()` returns one of ImgeData enum variants:
 

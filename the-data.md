@@ -7,7 +7,6 @@ let pixel = image.data()[y][x];
 ```
 
 Image::raw() returns one of ImgeData enum variants:
-- `RGB(data)` - (u8, u8, u8)
 
 | variant     | data         | meaning |
 |-------------|--------------|---------|

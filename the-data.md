@@ -20,3 +20,5 @@ let pixel = image.data()[y][x];
 | NDXA(pixels, palette, depth) | vov u8, vec of RGBA, Palette | indexed (palette) image with alpha |
 
 where vov is Vector of Vectors
+
+Grayscale and Palette are enums

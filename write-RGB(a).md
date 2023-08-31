@@ -34,7 +34,7 @@ fn truecolor() {
         });
     });
 
-    // 2. write it into a file
+    // 4. write it into a file
     build_apng(APNGBuilder::new("tmp/test-RGB.png", ImageData::RGB(vec![image_rgb]))).unwrap();
 }
 ```

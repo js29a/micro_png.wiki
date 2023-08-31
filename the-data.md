@@ -6,11 +6,17 @@ Image::data() always returns RGBA as (u16, u16, u16, u16) vector of rows contain
 let pixel = image.data()[y][x];
 ```
 
-Image::raw() returns one of ImgeData enum variants:
+`Image::raw()` returns one of ImgeData enum variants:
 
 | variant     | data         | meaning |
 |-------------|--------------|---------|
-| RGB(pixels) | (u8, u8, u8) | red, green, blue |
-| RGBA(pixels)| (u8, u8, u8, u8) | red, green, blue, alpha |
-| RGB16(pixels) | (u16, u16, u16) | red, green, blue |
-| RGBA16(pixels)| (u16, u16, u16, u16) | red, green, blue, alpha |
+| RGB(pixels) | vov (u8, u8, u8) | red, green, blue |
+| RGBA(pixels)| vov (u8, u8, u8, u8) | red, green, blue, alpha |
+| RGB16(pixels) | vov (u16, u16, u16) | red, green, blue |
+| RGBA16(pixels)| vov (u16, u16, u16, u16) | red, green, blue, alpha |
+| GRAY(pixels, depth) | vov u16, Grayscale | grayscale |
+| GRAYA(pixels, depth) | vov (u16, u16), Grayscale | grayscale with alpha |
+| NDX(pixels, palette, depth) | vov u8, vec of RGB, Palette | indexed (palette) image |
+| NDXA(pixels, palette, depth) | vov u8, vec of RGBA, Palette | indexed (palette) image with alpha |
+
+where vov is Vector of Vectors

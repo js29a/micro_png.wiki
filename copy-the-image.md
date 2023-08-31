@@ -1,5 +1,5 @@
-copy image into same format and into HDR format
------------------------------------------------
+copy RGBA 8-bit image into same format and into HDR format
+----------------------------------------------------------
 
 ```rust
 use micro_png::*;

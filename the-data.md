@@ -20,6 +20,6 @@ so it's a HDR image.
 | NDX(pixels, palette, depth) | vovov u8, vec of RGB, Palette | indexed (palette) image |
 | NDXA(pixels, palette, depth) | vovov u8, vec of RGBA, Palette | indexed (palette) image with alpha |
 
-where vov is Vector of Vectors of Vectors - frames then rows then pixel
+where vov is Vector of Vectors of Vectors - frames then rows then pixels
 
 Grayscale and Palette are enums

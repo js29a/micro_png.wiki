@@ -1,5 +1,12 @@
+simple examples
+---------------
+
 * [copy the image file](https://github.com/js29a/micro_png/wiki/copy-the-image)
 * [write RGB(a) image](https://github.com/js29a/micro_png/wiki/write-RGB(a))
+
+detailed structures description
+-------------------------------
+
 * [data structures](https://github.com/js29a/micro_png/wiki/the-data)
 
 Work in progress ... full docs coming soon

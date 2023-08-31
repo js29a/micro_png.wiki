@@ -13,7 +13,7 @@ fn truecolor() {
             let dy = (32.5 - y as f32) / 32.5;
             let dx = (32.5 - x as f32) / 32.5;
             let r = (dx * dx + dy * dy).sqrt();
-            image_rgba[y][x].0 = ((x >> 3) << 5) as u8; // blue
+            image_rgba[y][x].0 = ((x >> 3) << 5) as u8; // red
             image_rgba[y][x].1 = ((y >> 3) << 5) as u8; // green
             image_rgba[y][x].2 = 0xff; // blue
             image_rgba[y][x].3 = 255 - (r * 255.0) as u8; // alpha
@@ -28,7 +28,7 @@ fn truecolor() {
 
     (0 .. 64).for_each(|y| {
         (0 .. 64).for_each(|x| {
-            image_rgb[y][x].0 = ((x >> 3) << 5) as u8; // blue
+            image_rgb[y][x].0 = ((x >> 3) << 5) as u8; // red
             image_rgb[y][x].1 = ((y >> 3) << 5) as u8; // green
             image_rgb[y][x].2 = 0xff; // blue
         });

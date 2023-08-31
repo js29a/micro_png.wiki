@@ -17,7 +17,8 @@ fn image_copy() {
     }
 
     // 3. save it as HDR (16 bit component depth)
-    // please note, that image.data() always returns HDR data, i.e. RGBA as (u16, u16, u16, u16) y then x
+    // please note, that image.data() always returns HDR data,
+    // i.e. RGBA as (u16, u16, u16, u16) vector of rows containing pixels
     build_apng(APNGBuilder::new("tmp/test-HDR.png", ImageData::RGBA16(vec![image.data()]))).unwrap();
 }
 

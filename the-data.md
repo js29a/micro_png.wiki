@@ -9,7 +9,7 @@ so it's a HDR image.
 
 `Image::raw()` returns one of ImageData enum variants:
 
-| variant     | data         | meaning |
+| variant     | data         | components |
 |-------------|--------------|---------|
 | RGB(pixels) | vovov (u8, u8, u8) | red, green, blue |
 | RGBA(pixels)| vovov (u8, u8, u8, u8) | red, green, blue, alpha |

@@ -1,5 +1,5 @@
-copy image intp same format and into HDR format
-===============================================
+copy image into same format and into HDR format
+-----------------------------------------------
 
 ```rust
 use micro_png::*;

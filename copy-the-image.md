@@ -5,11 +5,11 @@ copy RGBA 8-bit image into same format and into HDR format
 use micro_png::*;
 
 fn image_copy() {
-    // 1. load the file, expecting RGBA 8 bit
+    // 1. load the file
     let image = read_png("fixtures/test.png").expect("can't load test.png");
 
     // 2. save it as TrueColor RGBA
-    if let ImageData::RGBA(rgba) = image.raw() { // be paranoid
+    if let ImageData::RGBA(rgba) = image.raw() { // be paranoid about file format
         build_apng(APNGBuilder::new("tmp/test-copy.png", ImageData::RGBA(rgba.to_vec()))).unwrap()
     }
     else {

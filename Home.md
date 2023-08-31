@@ -11,5 +11,3 @@ detailed structures description
 -------------------------------
 
 * [data structures](https://github.com/js29a/micro_png/wiki/the-data)
-
-Work in progress ... full docs coming soon

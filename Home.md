@@ -3,6 +3,7 @@ simple examples
 
 * [re-write the image file](https://github.com/js29a/micro_png/wiki/copy-the-image)
 * [write RGB(a) image](https://github.com/js29a/micro_png/wiki/write-RGB(a))
+* [creating animations](https://github.com/js29a/micro_png/wiki/animation)
 
 detailed structures description
 -------------------------------

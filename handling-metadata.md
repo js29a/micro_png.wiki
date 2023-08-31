@@ -1,5 +1,5 @@
-image metadataa access
-----------------------
+image metadata access
+---------------------
 
 ```rust
 use micro_png::*;

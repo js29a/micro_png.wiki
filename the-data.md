@@ -8,6 +8,7 @@ Source data for writing image and raw decoded data are stored in [ImageData](htt
 `Image::data()` always returns RGBA as `(u16, u16, u16, u16)` vector of rows containing pixels, i.e. indexing looks this way:
 ```rust
 let pixel = image.data()[y][x];
+let blue = image.data()[y][x].2;
 ```
 so it's a HDR image.
 

@@ -16,3 +16,7 @@ advanced usage
 --------------
 
 * [struggle for speed](https://github.com/js29a/micro_png/wiki/struggling-for-speed)
+
+----
+
+![lgplv3-147x51](https://github.com/js29a/micro_png/assets/78456/d9709828-8e8a-4740-a004-54eb77bfd1f1)

@@ -10,4 +10,9 @@ simple examples
 details
 -------
 
-* [data structures](https://github.com/js29a/micro_png/wiki/the-data)
+* [data structures](https://github.com/js29a/micro_png/wiki/the-data).
+
+advanced usage
+--------------
+
+* [struggling for speed](https://github.com/js29a/micro_png/wiki/struggling-for-speed)

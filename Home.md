@@ -7,7 +7,7 @@ simple examples
 * [image metadata](https://github.com/js29a/micro_png/wiki/handling-metadata)
 * [I/O with raw image bytes instead of files](https://github.com/js29a/micro_png/wiki/raw-bytes-interface)
 
-detailed structures description
--------------------------------
+details
+-------
 
 * [data structures](https://github.com/js29a/micro_png/wiki/the-data)

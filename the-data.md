@@ -24,6 +24,6 @@ so it's a HDR image.
 | NDX(pixels, palette, depth) | vovov u8, vec of RGB, Palette | indexed (palette) image - 1, 2, 4 or 8 bits |
 | NDXA(pixels, palette, depth) | vovov u8, vec of RGBA, Palette | indexed (palette) image with alpha - 1, 2, 4 or 8 bits |
 
-where vov is Vector of Vectors of Vectors - frames then rows then pixels
+where vovov is Vector of Vectors of Vectors - frames then rows then pixels
 
 [Grayscale](https://docs.rs/micro_png/0.3.3/micro_png/enum.Grayscale.html) and [Palette](https://docs.rs/micro_png/0.3.3/micro_png/enum.Palette.html) are enums

@@ -1,6 +1,10 @@
 data structure
 --------------
 
+The main structure that holds read image data is [Image](https://docs.rs/micro_png/0.3.3/micro_png/struct.Image.html).
+
+Source data for writing image and raw decoded data are stored in [ImageData](https://docs.rs/micro_png/0.3.3/micro_png/enum.ImageData.html) enum.
+
 `Image::data()` always returns RGBA as `(u16, u16, u16, u16)` vector of rows containing pixels, i.e. indexing looks this way:
 ```rust
 let pixel = image.data()[y][x];

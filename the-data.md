@@ -7,7 +7,7 @@ let pixel = image.data()[y][x];
 ```
 so it's a HDR image.
 
-`Image::raw()` returns one of ImageData enum variants:
+`Image::raw()` returns one of [ImageData](https://docs.rs/micro_png/0.3.3/micro_png/enum.ImageData.html) enum variants:
 
 | variant     | data         | components |
 |-------------|--------------|---------|
@@ -22,4 +22,4 @@ so it's a HDR image.
 
 where vov is Vector of Vectors of Vectors - frames then rows then pixels
 
-Grayscale and Palette are enums
+[Grayscale](https://docs.rs/micro_png/0.3.3/micro_png/enum.Grayscale.html) and [Palette](https://docs.rs/micro_png/0.3.3/micro_png/enum.Palette.html) are enums

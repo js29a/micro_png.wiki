@@ -20,7 +20,7 @@ basic examples
 details
 -------
 
-* [data structures](https://github.com/js29a/micro_png/wiki/the-data).
+* [data structures](https://github.com/js29a/micro_png/wiki/the-data)
 
 advanced usage
 --------------

@@ -8,8 +8,8 @@ installation
 
 `cargo add micro_png`
 
-basic examples
---------------
+basic examples - how to ...
+---------------------------
 
 * [re-write the image file](https://github.com/js29a/micro_png/wiki/copy-the-image)
 * [write RGB(a) image](https://github.com/js29a/micro_png/wiki/write-RGB(a))

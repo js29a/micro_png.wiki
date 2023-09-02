@@ -1,7 +1,7 @@
 about the project
 -----------------
 
-micro_png is Rust low-level minimalist APNG writer (with Adam7 option) and PNG reader with just a few dependencies. All possible formats are covered (including HDR).
+micro_png is Rust low-level minimalist APNG writer and PNG reader with just a few dependencies. All possible formats are covered (including HDR and Adam7).
 
 basic examples
 --------------
